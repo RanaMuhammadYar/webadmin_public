@@ -65,7 +65,7 @@
     <script src="{{ asset('assets/admin/js/custom.js') }}"></script>
 
     <!-- Switcher js -->
-    <script src="{{ asset('assets/admin/switcher/js/switcher.js') }}"></script>
+    {{-- <script src="{{ asset('assets/admin/switcher/js/switcher.js') }}"></script> --}}
 
     @if (session('error'))
         <script>

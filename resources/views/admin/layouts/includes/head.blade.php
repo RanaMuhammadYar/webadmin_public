@@ -28,7 +28,7 @@
     <!--Sidemenu css -->
     <link href="{{ asset('assets/admin/css/sidemenu.css') }}" rel="stylesheet">
 
-    <!-- P-scroll bar css-->
+    <!-- P-scroll bar-->    
     <link href="{{ asset('assets/admin/plugins/p-scrollbar/p-scrollbar.css') }}" rel="stylesheet" />
 
     <!---Icons css-->
@@ -54,8 +54,8 @@
     <link id="theme" href="{{ asset('assets/admin/colors/color1.css') }}" rel="stylesheet" type="text/css" />
 
     <!-- INTERNAL Switcher css -->
-    <link href="{{ asset('assets/admin/switcher/css/switcher.css') }}" rel="stylesheet" />
-    <link href="{{ asset('assets/admin/switcher/demo.css') }}" rel="stylesheet" />
+    {{-- <link href="{{ asset('assets/admin/switcher/css/switcher.css') }}" rel="stylesheet" />
+    <link href="{{ asset('assets/admin/switcher/demo.css') }}" rel="stylesheet" /> --}}
 
     {{-- custom css file --}}
     <link href="{{ asset('assets/admin/css/custom.css') }}" rel="stylesheet" />

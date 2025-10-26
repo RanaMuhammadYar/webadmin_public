@@ -1,7 +1,7 @@
 <?php
 
 namespace App\Providers;
-
+use Illuminate\Support\Facades\Schema;
 use App\Services\SettingService;
 use Illuminate\Support\ServiceProvider;
 
@@ -9,6 +9,7 @@ class ConfigServiceProvider extends ServiceProvider
 {
     public function boot()
     {
+        if (!Schema::hasTable('settings')) return;
         // load all settings once
         $settings = SettingService::all();
 

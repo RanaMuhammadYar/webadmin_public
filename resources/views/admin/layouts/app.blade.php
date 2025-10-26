@@ -7,7 +7,7 @@
 
 <body class="app sidebar-mini">
     <!-- Switcher -->
-    @include('admin.layouts.includes.switcher')
+    {{-- @include('admin.layouts.includes.switcher') --}}
     <!-- End Switcher -->
 
     <!---Global-loader-->
